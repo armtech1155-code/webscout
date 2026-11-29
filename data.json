@@ -1,6 +1,72 @@
 {
  "sites": [
   {
+   "name": "Tiny SFO",
+   "url": "https://tinysfo.com",
+   "domain": "tinysfo.com",
+   "category": "Finance",
+   "source": "Hacker News (Show HN)",
+   "signal": "370 points, 117 comments",
+   "found_date": "2026-11-29",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Archive95",
+   "url": "https://archive95.net",
+   "domain": "archive95.net",
+   "category": "Productivity",
+   "source": "Hacker News (Show HN)",
+   "signal": "81 points, 12 comments",
+   "found_date": "2026-11-29",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "A Best-in-Class iOS App",
+   "url": "https://bestinclassiosapp.com",
+   "domain": "bestinclassiosapp.com",
+   "category": "Design & 3D",
+   "source": "Lobsters",
+   "signal": "5 points",
+   "found_date": "2026-11-29",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Thenewstack",
+   "url": "https://thenewstack.io",
+   "domain": "thenewstack.io",
+   "category": "Education",
+   "source": "Hacker News search",
+   "signal": "3 points, 0 comments",
+   "found_date": "2026-11-29",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Tesseracted Labs GmbH",
+   "url": "https://tesseracted.com",
+   "domain": "tesseracted.com",
+   "category": "Productivity",
+   "source": "Hacker News (Show HN)",
+   "signal": "37 points, 13 comments",
+   "found_date": "2026-11-29",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Elliot Bonneville",
+   "url": "https://elliotbonneville.com",
+   "domain": "elliotbonneville.com",
+   "category": "Productivity",
+   "source": "Hacker News (Show HN)",
+   "signal": "28 points, 29 comments",
+   "found_date": "2026-11-29",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Construct22",
    "url": "https://construct22.com",
    "domain": "construct22.com",
@@ -1216,13 +1282,14 @@
   "2026-11-25": 3,
   "2026-11-26": 4,
   "2026-11-27": 2,
-  "2026-11-28": 4
+  "2026-11-28": 4,
+  "2026-11-29": 6
  },
  "sources": [
-  "src_hn_keywords: 670 items",
-  "src_hn_show: 393 items",
-  "src_lobsters: 96 items",
-  "candidates after filtering: 275"
+  "src_hn_keywords: 677 items",
+  "src_hn_show: 394 items",
+  "src_lobsters: 98 items",
+  "candidates after filtering: 273"
  ],
- "updated": "2026-11-28T04:59:04.001760Z"
+ "updated": "2026-11-29T05:04:27.416175Z"
 }
