@@ -1373,13 +1373,14 @@
   "2026-11-28": 4,
   "2026-11-29": 6,
   "2026-11-30": 4,
-  "2026-12-01": 4
+  "2026-12-01": 4,
+  "2026-12-02": 0
  },
  "sources": [
-  "src_hn_keywords: 672 items",
+  "src_hn_keywords: 673 items",
   "src_hn_show: 394 items",
   "src_lobsters: 98 items",
-  "candidates after filtering: 274"
+  "candidates after filtering: 273"
  ],
- "updated": "2026-12-01T06:14:07.771292Z"
+ "updated": "2026-12-02T06:09:40.562881Z"
 }
