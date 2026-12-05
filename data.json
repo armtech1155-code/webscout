@@ -1,6 +1,17 @@
 {
  "sites": [
   {
+   "name": "OfflaneAI",
+   "url": "https://offlaneai.com",
+   "domain": "offlaneai.com",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "29 points, 10 comments",
+   "found_date": "2026-12-05",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Common Knowledge Maps",
    "url": "https://ourcommonknowledge.com",
    "domain": "ourcommonknowledge.com",
@@ -1431,13 +1442,14 @@
   "2026-12-01": 4,
   "2026-12-02": 0,
   "2026-12-03": 4,
-  "2026-12-04": 1
+  "2026-12-04": 1,
+  "2026-12-05": 1
  },
  "sources": [
-  "src_hn_keywords: 680 items",
-  "src_hn_show: 394 items",
-  "src_lobsters: 100 items",
-  "candidates after filtering: 271"
+  "src_hn_keywords: 672 items",
+  "src_hn_show: 393 items",
+  "src_lobsters: 96 items",
+  "candidates after filtering: 272"
  ],
- "updated": "2026-12-04T05:10:20.985457Z"
+ "updated": "2026-12-05T04:59:40.499832Z"
 }
