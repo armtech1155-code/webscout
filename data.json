@@ -1,6 +1,39 @@
 {
  "sites": [
   {
+   "name": "Ibex",
+   "url": "https://ibexlang.org",
+   "domain": "ibexlang.org",
+   "category": "Education",
+   "source": "Hacker News (Show HN)",
+   "signal": "24 points, 7 comments",
+   "found_date": "2026-12-06",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "OpenBSD Journal",
+   "url": "https://undeadly.org",
+   "domain": "undeadly.org",
+   "category": "Finance",
+   "source": "Lobsters",
+   "signal": "5 points",
+   "found_date": "2026-12-06",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Foliosort",
+   "url": "https://foliosort.app",
+   "domain": "foliosort.app",
+   "category": "Photo & Video",
+   "source": "Hacker News search",
+   "signal": "3 points, 1 comments",
+   "found_date": "2026-12-06",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "OfflaneAI",
    "url": "https://offlaneai.com",
    "domain": "offlaneai.com",
@@ -1443,13 +1476,14 @@
   "2026-12-02": 0,
   "2026-12-03": 4,
   "2026-12-04": 1,
-  "2026-12-05": 1
+  "2026-12-05": 1,
+  "2026-12-06": 3
  },
  "sources": [
-  "src_hn_keywords: 672 items",
+  "src_hn_keywords: 677 items",
   "src_hn_show: 393 items",
-  "src_lobsters: 96 items",
-  "candidates after filtering: 272"
+  "src_lobsters: 98 items",
+  "candidates after filtering: 277"
  ],
- "updated": "2026-12-05T04:59:40.499832Z"
+ "updated": "2026-12-06T05:02:43.785809Z"
 }
