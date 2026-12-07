@@ -1,6 +1,17 @@
 {
  "sites": [
   {
+   "name": "BannedWhere",
+   "url": "https://bannedwhere.com",
+   "domain": "bannedwhere.com",
+   "category": "Food & Drink",
+   "source": "Hacker News (Show HN)",
+   "signal": "10 points, 0 comments",
+   "found_date": "2026-12-07",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Ibex",
    "url": "https://ibexlang.org",
    "domain": "ibexlang.org",
@@ -1477,13 +1488,14 @@
   "2026-12-03": 4,
   "2026-12-04": 1,
   "2026-12-05": 1,
-  "2026-12-06": 3
+  "2026-12-06": 3,
+  "2026-12-07": 1
  },
  "sources": [
-  "src_hn_keywords: 677 items",
+  "src_hn_keywords: 674 items",
   "src_hn_show: 393 items",
-  "src_lobsters: 98 items",
-  "candidates after filtering: 277"
+  "src_lobsters: 100 items",
+  "candidates after filtering: 281"
  ],
- "updated": "2026-12-06T05:02:43.785809Z"
+ "updated": "2026-12-07T05:18:55.007269Z"
 }
