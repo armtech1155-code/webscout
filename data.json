@@ -1,6 +1,39 @@
 {
  "sites": [
   {
+   "name": "Free Bank Money",
+   "url": "https://freebankmoney.com",
+   "domain": "freebankmoney.com",
+   "category": "Finance",
+   "source": "Hacker News search",
+   "signal": "32 points, 16 comments",
+   "found_date": "2026-12-08",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Sylvain Kerkour",
+   "url": "https://kerkour.com",
+   "domain": "kerkour.com",
+   "category": "Design & 3D",
+   "source": "Lobsters",
+   "signal": "7 points",
+   "found_date": "2026-12-08",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "MrBruh's Epic Blog",
+   "url": "https://mrbruh.com",
+   "domain": "mrbruh.com",
+   "category": "Photo & Video",
+   "source": "Lobsters",
+   "signal": "6 points",
+   "found_date": "2026-12-08",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "BannedWhere",
    "url": "https://bannedwhere.com",
    "domain": "bannedwhere.com",
@@ -1489,13 +1522,14 @@
   "2026-12-04": 1,
   "2026-12-05": 1,
   "2026-12-06": 3,
-  "2026-12-07": 1
+  "2026-12-07": 1,
+  "2026-12-08": 3
  },
  "sources": [
-  "src_hn_keywords: 674 items",
+  "src_hn_keywords: 670 items",
   "src_hn_show: 393 items",
-  "src_lobsters: 100 items",
-  "candidates after filtering: 281"
+  "src_lobsters: 96 items",
+  "candidates after filtering: 280"
  ],
- "updated": "2026-12-07T05:18:55.007269Z"
+ "updated": "2026-12-08T05:05:03.761786Z"
 }
