@@ -1,6 +1,28 @@
 {
  "sites": [
   {
+   "name": "International Business Times",
+   "url": "https://ibtimes.co.uk",
+   "domain": "ibtimes.co.uk",
+   "category": "Finance",
+   "source": "Hacker News search",
+   "signal": "557 points, 289 comments",
+   "found_date": "2026-12-09",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Stonks FM · hear the market",
+   "url": "https://stonksfm.com",
+   "domain": "stonksfm.com",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "3 points, 1 comments",
+   "found_date": "2026-12-09",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Free Bank Money",
    "url": "https://freebankmoney.com",
    "domain": "freebankmoney.com",
@@ -1523,13 +1545,14 @@
   "2026-12-05": 1,
   "2026-12-06": 3,
   "2026-12-07": 1,
-  "2026-12-08": 3
+  "2026-12-08": 3,
+  "2026-12-09": 2
  },
  "sources": [
-  "src_hn_keywords: 670 items",
-  "src_hn_show: 393 items",
-  "src_lobsters: 96 items",
-  "candidates after filtering: 280"
+  "src_hn_keywords: 661 items",
+  "src_hn_show: 392 items",
+  "src_lobsters: 100 items",
+  "candidates after filtering: 272"
  ],
- "updated": "2026-12-08T05:05:03.761786Z"
+ "updated": "2026-12-09T05:29:12.842098Z"
 }
