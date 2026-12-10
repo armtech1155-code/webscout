@@ -1,6 +1,17 @@
 {
  "sites": [
   {
+   "name": "The Sticker Kitchen",
+   "url": "https://thestickerkitchen.com",
+   "domain": "thestickerkitchen.com",
+   "category": "Photo & Video",
+   "source": "Hacker News search",
+   "signal": "17 points, 20 comments",
+   "found_date": "2026-12-10",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "International Business Times",
    "url": "https://ibtimes.co.uk",
    "domain": "ibtimes.co.uk",
@@ -1546,13 +1557,14 @@
   "2026-12-06": 3,
   "2026-12-07": 1,
   "2026-12-08": 3,
-  "2026-12-09": 2
+  "2026-12-09": 2,
+  "2026-12-10": 1
  },
  "sources": [
-  "src_hn_keywords: 661 items",
+  "src_hn_keywords: 692 items",
   "src_hn_show: 392 items",
-  "src_lobsters: 100 items",
-  "candidates after filtering: 272"
+  "src_lobsters: 92 items",
+  "candidates after filtering: 271"
  ],
- "updated": "2026-12-09T05:29:12.842098Z"
+ "updated": "2026-12-10T05:43:43.078771Z"
 }
