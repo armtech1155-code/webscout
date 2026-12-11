@@ -1,6 +1,39 @@
 {
  "sites": [
   {
+   "name": "Why I Left Google",
+   "url": "https://whyileftgoogle.ai",
+   "domain": "whyileftgoogle.ai",
+   "category": "Utilities",
+   "source": "Hacker News search",
+   "signal": "83 points, 145 comments",
+   "found_date": "2026-12-11",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "pistograph",
+   "url": "https://pistograph.com",
+   "domain": "pistograph.com",
+   "category": "Photo & Video",
+   "source": "Hacker News (Show HN)",
+   "signal": "12 points, 9 comments",
+   "found_date": "2026-12-11",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Hugh Parry",
+   "url": "https://hughparry.com",
+   "domain": "hughparry.com",
+   "category": "Photo & Video",
+   "source": "Hacker News search",
+   "signal": "5 points, 2 comments",
+   "found_date": "2026-12-11",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "The Sticker Kitchen",
    "url": "https://thestickerkitchen.com",
    "domain": "thestickerkitchen.com",
@@ -1558,13 +1591,14 @@
   "2026-12-07": 1,
   "2026-12-08": 3,
   "2026-12-09": 2,
-  "2026-12-10": 1
+  "2026-12-10": 1,
+  "2026-12-11": 3
  },
  "sources": [
-  "src_hn_keywords: 692 items",
-  "src_hn_show: 392 items",
-  "src_lobsters: 92 items",
-  "candidates after filtering: 271"
+  "src_hn_keywords: 686 items",
+  "src_hn_show: 391 items",
+  "src_lobsters: 100 items",
+  "candidates after filtering: 278"
  ],
- "updated": "2026-12-10T05:43:43.078771Z"
+ "updated": "2026-12-11T05:37:32.008894Z"
 }
