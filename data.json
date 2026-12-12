@@ -1,6 +1,39 @@
 {
  "sites": [
   {
+   "name": "ProducerTube",
+   "url": "https://producertube.org",
+   "domain": "producertube.org",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "14 points, 4 comments",
+   "found_date": "2026-12-12",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Unplug Stays",
+   "url": "https://unplugstays.com",
+   "domain": "unplugstays.com",
+   "category": "Photo & Video",
+   "source": "Hacker News (Show HN)",
+   "signal": "12 points, 2 comments",
+   "found_date": "2026-12-12",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Portable Markdown",
+   "url": "https://portablemarkdown.com",
+   "domain": "portablemarkdown.com",
+   "category": "Productivity",
+   "source": "Lobsters",
+   "signal": "7 points",
+   "found_date": "2026-12-12",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Why I Left Google",
    "url": "https://whyileftgoogle.ai",
    "domain": "whyileftgoogle.ai",
@@ -1592,13 +1625,14 @@
   "2026-12-08": 3,
   "2026-12-09": 2,
   "2026-12-10": 1,
-  "2026-12-11": 3
+  "2026-12-11": 3,
+  "2026-12-12": 3
  },
  "sources": [
-  "src_hn_keywords: 686 items",
+  "src_hn_keywords: 664 items",
   "src_hn_show: 391 items",
-  "src_lobsters: 100 items",
-  "candidates after filtering: 278"
+  "src_lobsters: 96 items",
+  "candidates after filtering: 275"
  ],
- "updated": "2026-12-11T05:37:32.008894Z"
+ "updated": "2026-12-12T05:20:51.310200Z"
 }
