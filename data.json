@@ -1,6 +1,72 @@
 {
  "sites": [
   {
+   "name": "No Slop UI",
+   "url": "https://no-slop-ui.dev",
+   "domain": "no-slop-ui.dev",
+   "category": "Design & 3D",
+   "source": "Hacker News (Show HN)",
+   "signal": "155 points, 106 comments",
+   "found_date": "2026-12-13",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Konrad Völkel",
+   "url": "https://konradvoelkel.com",
+   "domain": "konradvoelkel.com",
+   "category": "Education",
+   "source": "Hacker News search",
+   "signal": "12 points, 1 comments",
+   "found_date": "2026-12-13",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Sacho",
+   "url": "https://sachoapp.com",
+   "domain": "sachoapp.com",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "5 points, 0 comments",
+   "found_date": "2026-12-13",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Hubris",
+   "url": "https://hubris.live",
+   "domain": "hubris.live",
+   "category": "Productivity",
+   "source": "Hacker News search",
+   "signal": "5 points, 2 comments",
+   "found_date": "2026-12-13",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Modeloop",
+   "url": "https://modeloop.app",
+   "domain": "modeloop.app",
+   "category": "Design & 3D",
+   "source": "Hacker News (Show HN)",
+   "signal": "36 points, 13 comments",
+   "found_date": "2026-12-13",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Degrader",
+   "url": "https://degrader.site",
+   "domain": "degrader.site",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "4 points, 1 comments",
+   "found_date": "2026-12-13",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "ProducerTube",
    "url": "https://producertube.org",
    "domain": "producertube.org",
@@ -1626,13 +1692,14 @@
   "2026-12-09": 2,
   "2026-12-10": 1,
   "2026-12-11": 3,
-  "2026-12-12": 3
+  "2026-12-12": 3,
+  "2026-12-13": 6
  },
  "sources": [
-  "src_hn_keywords: 664 items",
-  "src_hn_show: 391 items",
+  "src_hn_keywords: 650 items",
+  "src_hn_show: 392 items",
   "src_lobsters: 96 items",
-  "candidates after filtering: 275"
+  "candidates after filtering: 267"
  ],
- "updated": "2026-12-12T05:20:51.310200Z"
+ "updated": "2026-12-13T06:00:36.539123Z"
 }
