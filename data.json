@@ -1,6 +1,61 @@
 {
  "sites": [
   {
+   "name": "AgentJam",
+   "url": "https://agentjam.com",
+   "domain": "agentjam.com",
+   "category": "Finance",
+   "source": "Hacker News search",
+   "signal": "40 points, 24 comments",
+   "found_date": "2026-12-14",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "P3dk",
+   "url": "https://p3dk.com",
+   "domain": "p3dk.com",
+   "category": "Design & 3D",
+   "source": "Hacker News (Show HN)",
+   "signal": "11 points, 1 comments",
+   "found_date": "2026-12-14",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "New Page",
+   "url": "https://new-page.me",
+   "domain": "new-page.me",
+   "category": "Productivity",
+   "source": "Hacker News search",
+   "signal": "6 points, 5 comments",
+   "found_date": "2026-12-14",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Celesketch",
+   "url": "https://celesketch.com",
+   "domain": "celesketch.com",
+   "category": "Design & 3D",
+   "source": "Hacker News (Show HN)",
+   "signal": "11 points, 1 comments",
+   "found_date": "2026-12-14",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Blog",
+   "url": "https://healeycodes.com",
+   "domain": "healeycodes.com",
+   "category": "Design & 3D",
+   "source": "Hacker News search",
+   "signal": "6 points, 0 comments",
+   "found_date": "2026-12-14",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "No Slop UI",
    "url": "https://no-slop-ui.dev",
    "domain": "no-slop-ui.dev",
@@ -1693,13 +1748,14 @@
   "2026-12-10": 1,
   "2026-12-11": 3,
   "2026-12-12": 3,
-  "2026-12-13": 6
+  "2026-12-13": 6,
+  "2026-12-14": 5
  },
  "sources": [
-  "src_hn_keywords: 650 items",
+  "src_hn_keywords: 657 items",
   "src_hn_show: 392 items",
-  "src_lobsters: 96 items",
-  "candidates after filtering: 267"
+  "src_lobsters: 92 items",
+  "candidates after filtering: 279"
  ],
- "updated": "2026-12-13T06:00:36.539123Z"
+ "updated": "2026-12-14T20:38:18.344905Z"
 }
