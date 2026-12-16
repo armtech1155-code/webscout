@@ -1,6 +1,50 @@
 {
  "sites": [
   {
+   "name": "Threedollarqrcode",
+   "url": "https://threedollarqrcode.com",
+   "domain": "threedollarqrcode.com",
+   "category": "Utilities",
+   "source": "Hacker News (Show HN)",
+   "signal": "45 points, 7 comments",
+   "found_date": "2026-12-16",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Pointers Gone Wild",
+   "url": "https://pointersgonewild.com",
+   "domain": "pointersgonewild.com",
+   "category": "Design & 3D",
+   "source": "Lobsters",
+   "signal": "10 points",
+   "found_date": "2026-12-16",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Tunerva™ Radio",
+   "url": "https://tunerva.app",
+   "domain": "tunerva.app",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "4 points, 6 comments",
+   "found_date": "2026-12-16",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "StandIn",
+   "url": "https://standincam.com",
+   "domain": "standincam.com",
+   "category": "Photo & Video",
+   "source": "Hacker News search",
+   "signal": "3 points, 0 comments",
+   "found_date": "2026-12-16",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "AgentJam",
    "url": "https://agentjam.com",
    "domain": "agentjam.com",
@@ -1749,13 +1793,14 @@
   "2026-12-11": 3,
   "2026-12-12": 3,
   "2026-12-13": 6,
-  "2026-12-14": 5
+  "2026-12-14": 5,
+  "2026-12-16": 4
  },
  "sources": [
-  "src_hn_keywords: 657 items",
-  "src_hn_show: 392 items",
-  "src_lobsters: 92 items",
-  "candidates after filtering: 279"
+  "src_hn_keywords: 671 items",
+  "src_hn_show: 391 items",
+  "src_lobsters: 100 items",
+  "candidates after filtering: 280"
  ],
- "updated": "2026-12-14T20:38:18.344905Z"
+ "updated": "2026-12-16T00:10:48.857764Z"
 }
