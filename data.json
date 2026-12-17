@@ -1,6 +1,17 @@
 {
  "sites": [
   {
+   "name": "DYNOMIGHT INTERNET WEBSITE",
+   "url": "https://dynomight.net",
+   "domain": "dynomight.net",
+   "category": "Design & 3D",
+   "source": "Lobsters",
+   "signal": "38 points",
+   "found_date": "2026-12-17",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "ignormatyk",
    "url": "https://xpil.eu",
    "domain": "xpil.eu",
@@ -1805,13 +1816,14 @@
   "2026-12-12": 3,
   "2026-12-13": 6,
   "2026-12-14": 5,
-  "2026-12-16": 5
+  "2026-12-16": 5,
+  "2026-12-17": 1
  },
  "sources": [
-  "src_hn_keywords: 681 items",
+  "src_hn_keywords: 702 items",
   "src_hn_show: 391 items",
   "src_lobsters: 100 items",
-  "candidates after filtering: 274"
+  "candidates after filtering: 277"
  ],
- "updated": "2026-12-16T15:14:51.767961Z"
+ "updated": "2026-12-17T10:53:59.215928Z"
 }
