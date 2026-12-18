@@ -1,6 +1,39 @@
 {
  "sites": [
   {
+   "name": "The Wisdom Table",
+   "url": "https://wisdomtable.ai",
+   "domain": "wisdomtable.ai",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "489 points, 148 comments",
+   "found_date": "2026-12-18",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Offpunk",
+   "url": "https://offpunk.net",
+   "domain": "offpunk.net",
+   "category": "Education",
+   "source": "Lobsters",
+   "signal": "34 points",
+   "found_date": "2026-12-18",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "EVA Type",
+   "url": "https://evatype.dev",
+   "domain": "evatype.dev",
+   "category": "Design & 3D",
+   "source": "Hacker News search",
+   "signal": "7 points, 6 comments",
+   "found_date": "2026-12-18",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "DYNOMIGHT INTERNET WEBSITE",
    "url": "https://dynomight.net",
    "domain": "dynomight.net",
@@ -1817,13 +1850,14 @@
   "2026-12-13": 6,
   "2026-12-14": 5,
   "2026-12-16": 5,
-  "2026-12-17": 1
+  "2026-12-17": 1,
+  "2026-12-18": 3
  },
  "sources": [
-  "src_hn_keywords: 702 items",
-  "src_hn_show: 391 items",
+  "src_hn_keywords: 712 items",
+  "src_hn_show: 392 items",
   "src_lobsters: 100 items",
-  "candidates after filtering: 277"
+  "candidates after filtering: 285"
  ],
- "updated": "2026-12-17T10:53:59.215928Z"
+ "updated": "2026-12-18T10:27:48.259094Z"
 }
