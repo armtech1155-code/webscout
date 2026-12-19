@@ -1,6 +1,28 @@
 {
  "sites": [
   {
+   "name": "Valuationvertigo",
+   "url": "https://valuationvertigo.com",
+   "domain": "valuationvertigo.com",
+   "category": "Finance",
+   "source": "Hacker News (Show HN)",
+   "signal": "14 points, 3 comments",
+   "found_date": "2026-12-19",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "マリウス",
+   "url": "https://xn--gckvb8fzb.com",
+   "domain": "xn--gckvb8fzb.com",
+   "category": "Productivity",
+   "source": "Lobsters",
+   "signal": "6 points",
+   "found_date": "2026-12-19",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "The Wisdom Table",
    "url": "https://wisdomtable.ai",
    "domain": "wisdomtable.ai",
@@ -1851,13 +1873,14 @@
   "2026-12-14": 5,
   "2026-12-16": 5,
   "2026-12-17": 1,
-  "2026-12-18": 3
+  "2026-12-18": 3,
+  "2026-12-19": 2
  },
  "sources": [
-  "src_hn_keywords: 712 items",
-  "src_hn_show: 392 items",
-  "src_lobsters: 100 items",
-  "candidates after filtering: 285"
+  "src_hn_keywords: 715 items",
+  "src_hn_show: 391 items",
+  "src_lobsters: 96 items",
+  "candidates after filtering: 279"
  ],
- "updated": "2026-12-18T10:27:48.259094Z"
+ "updated": "2026-12-19T09:59:04.005194Z"
 }
