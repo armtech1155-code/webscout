@@ -1,6 +1,94 @@
 {
  "sites": [
   {
+   "name": "Rejigged",
+   "url": "https://rejigged.app",
+   "domain": "rejigged.app",
+   "category": "Design & 3D",
+   "source": "Hacker News (Show HN)",
+   "signal": "84 points, 23 comments",
+   "found_date": "2026-12-26",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Microsprite",
+   "url": "https://microsprite.com",
+   "domain": "microsprite.com",
+   "category": "Photo & Video",
+   "source": "Hacker News (Show HN)",
+   "signal": "49 points, 13 comments",
+   "found_date": "2026-12-26",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Kova",
+   "url": "https://kovaboard.app",
+   "domain": "kovaboard.app",
+   "category": "Productivity",
+   "source": "Hacker News search",
+   "signal": "5 points, 0 comments",
+   "found_date": "2026-12-26",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "GUS BY HEART",
+   "url": "https://gusbyheart.se",
+   "domain": "gusbyheart.se",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "3 points, 4 comments",
+   "found_date": "2026-12-26",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Aprompt",
+   "url": "https://aprompt.org",
+   "domain": "aprompt.org",
+   "category": "Photo & Video",
+   "source": "Hacker News search",
+   "signal": "6 points, 1 comments",
+   "found_date": "2026-12-26",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "James Ross",
+   "url": "https://jross.dev",
+   "domain": "jross.dev",
+   "category": "Design & 3D",
+   "source": "Hacker News search",
+   "signal": "6 points, 1 comments",
+   "found_date": "2026-12-26",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "potluck",
+   "url": "https://potluckpicks.com",
+   "domain": "potluckpicks.com",
+   "category": "Photo & Video",
+   "source": "Hacker News search",
+   "signal": "3 points, 0 comments",
+   "found_date": "2026-12-26",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Clementrog",
+   "url": "https://clementrog.com",
+   "domain": "clementrog.com",
+   "category": "Design & 3D",
+   "source": "Hacker News search",
+   "signal": "3 points, 3 comments",
+   "found_date": "2026-12-26",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Mack Grenfell",
    "url": "https://mackgrenfell.com",
    "domain": "mackgrenfell.com",
@@ -2023,13 +2111,14 @@
   "2026-12-22": 2,
   "2026-12-23": 1,
   "2026-12-24": 4,
-  "2026-12-25": 3
+  "2026-12-25": 3,
+  "2026-12-26": 8
  },
  "sources": [
-  "src_hn_keywords: 689 items",
-  "src_hn_show: 390 items",
-  "src_lobsters: 96 items",
-  "candidates after filtering: 269"
+  "src_hn_keywords: 678 items",
+  "src_hn_show: 389 items",
+  "src_lobsters: 94 items",
+  "candidates after filtering: 256"
  ],
- "updated": "2026-12-25T11:27:40.476465Z"
+ "updated": "2026-12-26T10:55:56.643239Z"
 }
