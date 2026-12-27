@@ -1,6 +1,50 @@
 {
  "sites": [
   {
+   "name": "Dockazor",
+   "url": "https://dockazor.com",
+   "domain": "dockazor.com",
+   "category": "Productivity",
+   "source": "Hacker News (Show HN)",
+   "signal": "11 points, 1 comments",
+   "found_date": "2026-12-27",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Atlas Whiz",
+   "url": "https://atlaswhiz.app",
+   "domain": "atlaswhiz.app",
+   "category": "Education",
+   "source": "Hacker News search",
+   "signal": "3 points, 3 comments",
+   "found_date": "2026-12-27",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Bear Blog",
+   "url": "https://bearblog.dev",
+   "domain": "bearblog.dev",
+   "category": "Utilities",
+   "source": "Hacker News search",
+   "signal": "3 points, 1 comments",
+   "found_date": "2026-12-27",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Mktwsk",
+   "url": "https://mktwsk.com",
+   "domain": "mktwsk.com",
+   "category": "Productivity",
+   "source": "Hacker News search",
+   "signal": "3 points, 1 comments",
+   "found_date": "2026-12-27",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Rejigged",
    "url": "https://rejigged.app",
    "domain": "rejigged.app",
@@ -2112,13 +2156,14 @@
   "2026-12-23": 1,
   "2026-12-24": 4,
   "2026-12-25": 3,
-  "2026-12-26": 8
+  "2026-12-26": 8,
+  "2026-12-27": 4
  },
  "sources": [
-  "src_hn_keywords: 678 items",
-  "src_hn_show: 389 items",
-  "src_lobsters: 94 items",
-  "candidates after filtering: 256"
+  "src_hn_keywords: 636 items",
+  "src_hn_show: 390 items",
+  "src_lobsters: 98 items",
+  "candidates after filtering: 239"
  ],
- "updated": "2026-12-26T10:55:56.643239Z"
+ "updated": "2026-12-27T11:08:03.094886Z"
 }
