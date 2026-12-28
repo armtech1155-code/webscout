@@ -1,6 +1,50 @@
 {
  "sites": [
   {
+   "name": "UnfoldML :",
+   "url": "https://unfoldml.com",
+   "domain": "unfoldml.com",
+   "category": "Education",
+   "source": "Hacker News (Show HN)",
+   "signal": "12 points, 0 comments",
+   "found_date": "2026-12-28",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "KAD",
+   "url": "https://kad8.com",
+   "domain": "kad8.com",
+   "category": "Productivity",
+   "source": "Lobsters",
+   "signal": "2 points",
+   "found_date": "2026-12-28",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Paul Mairo",
+   "url": "https://rmpr.xyz",
+   "domain": "rmpr.xyz",
+   "category": "Education",
+   "source": "Lobsters",
+   "signal": "4 points",
+   "found_date": "2026-12-28",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "DLM Translate",
+   "url": "https://dlmtranslate.com",
+   "domain": "dlmtranslate.com",
+   "category": "Education",
+   "source": "Hacker News search",
+   "signal": "3 points, 1 comments",
+   "found_date": "2026-12-28",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Dockazor",
    "url": "https://dockazor.com",
    "domain": "dockazor.com",
@@ -2157,13 +2201,14 @@
   "2026-12-24": 4,
   "2026-12-25": 3,
   "2026-12-26": 8,
-  "2026-12-27": 4
+  "2026-12-27": 4,
+  "2026-12-28": 4
  },
  "sources": [
-  "src_hn_keywords: 636 items",
+  "src_hn_keywords: 658 items",
   "src_hn_show: 390 items",
-  "src_lobsters: 98 items",
-  "candidates after filtering: 239"
+  "src_lobsters: 96 items",
+  "candidates after filtering: 246"
  ],
- "updated": "2026-12-27T11:08:03.094886Z"
+ "updated": "2026-12-28T12:57:30.612899Z"
 }
