@@ -1,6 +1,17 @@
 {
  "sites": [
   {
+   "name": "Live SFO · LiveFly.net",
+   "url": "https://livefly.net",
+   "domain": "livefly.net",
+   "category": "Design & 3D",
+   "source": "Hacker News search",
+   "signal": "4 points, 0 comments",
+   "found_date": "2026-12-29",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "UnfoldML :",
    "url": "https://unfoldml.com",
    "domain": "unfoldml.com",
@@ -2202,13 +2213,14 @@
   "2026-12-25": 3,
   "2026-12-26": 8,
   "2026-12-27": 4,
-  "2026-12-28": 4
+  "2026-12-28": 4,
+  "2026-12-29": 1
  },
  "sources": [
-  "src_hn_keywords: 658 items",
-  "src_hn_show: 390 items",
+  "src_hn_keywords: 673 items",
+  "src_hn_show: 389 items",
   "src_lobsters: 96 items",
-  "candidates after filtering: 246"
+  "candidates after filtering: 240"
  ],
- "updated": "2026-12-28T12:57:30.612899Z"
+ "updated": "2026-12-29T12:12:38.766316Z"
 }
