@@ -1,6 +1,83 @@
 {
  "sites": [
   {
+   "name": "Utilityscoreboard",
+   "url": "https://utilityscoreboard.com",
+   "domain": "utilityscoreboard.com",
+   "category": "Utilities",
+   "source": "Hacker News (Show HN)",
+   "signal": "11 points, 3 comments",
+   "found_date": "2026-12-31",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "קול-אות",
+   "url": "https://kol-ot.org",
+   "domain": "kol-ot.org",
+   "category": "Design & 3D",
+   "source": "Lobsters",
+   "signal": "6 points",
+   "found_date": "2026-12-31",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "AdaShape",
+   "url": "https://adashape.com",
+   "domain": "adashape.com",
+   "category": "Photo & Video",
+   "source": "Hacker News search",
+   "signal": "4 points, 1 comments",
+   "found_date": "2026-12-31",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Bordawax",
+   "url": "https://bordawax.com",
+   "domain": "bordawax.com",
+   "category": "Music & Audio",
+   "source": "Hacker News search",
+   "signal": "3 points, 1 comments",
+   "found_date": "2026-12-31",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Cofree",
+   "url": "https://cofree.coffee",
+   "domain": "cofree.coffee",
+   "category": "Food & Drink",
+   "source": "Lobsters",
+   "signal": "3 points",
+   "found_date": "2026-12-31",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Grądy",
+   "url": "https://viahorizon.com",
+   "domain": "viahorizon.com",
+   "category": "Design & 3D",
+   "source": "Hacker News search",
+   "signal": "5 points, 2 comments",
+   "found_date": "2026-12-31",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Techiavellian",
+   "url": "https://techiavellian.com",
+   "domain": "techiavellian.com",
+   "category": "Design & 3D",
+   "source": "Hacker News search",
+   "signal": "4 points, 0 comments",
+   "found_date": "2026-12-31",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Maxbridgland",
    "url": "https://maxbridgland.com",
    "domain": "maxbridgland.com",
@@ -2259,13 +2336,14 @@
   "2026-12-27": 4,
   "2026-12-28": 4,
   "2026-12-29": 1,
-  "2026-12-30": 4
+  "2026-12-30": 4,
+  "2026-12-31": 7
  },
  "sources": [
-  "src_hn_keywords: 657 items",
+  "src_hn_keywords: 619 items",
   "src_hn_show: 389 items",
-  "src_lobsters: 100 items",
-  "candidates after filtering: 246"
+  "src_lobsters: 96 items",
+  "candidates after filtering: 242"
  ],
- "updated": "2026-12-30T11:43:12.748086Z"
+ "updated": "2026-12-31T12:07:15.748288Z"
 }
