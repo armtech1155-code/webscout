@@ -1,6 +1,17 @@
 {
  "sites": [
   {
+   "name": "ArchLang",
+   "url": "https://archlang.uk",
+   "domain": "archlang.uk",
+   "category": "Design & 3D",
+   "source": "Hacker News (Show HN)",
+   "signal": "274 points, 70 comments",
+   "found_date": "2027-01-01",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "Utilityscoreboard",
    "url": "https://utilityscoreboard.com",
    "domain": "utilityscoreboard.com",
@@ -2337,13 +2348,14 @@
   "2026-12-28": 4,
   "2026-12-29": 1,
   "2026-12-30": 4,
-  "2026-12-31": 7
+  "2026-12-31": 7,
+  "2027-01-01": 1
  },
  "sources": [
-  "src_hn_keywords: 619 items",
-  "src_hn_show: 389 items",
-  "src_lobsters: 96 items",
-  "candidates after filtering: 242"
+  "src_hn_keywords: 679 items",
+  "src_hn_show: 387 items",
+  "src_lobsters: 92 items",
+  "candidates after filtering: 240"
  ],
- "updated": "2026-12-31T12:07:15.748288Z"
+ "updated": "2027-01-01T12:25:21.487860Z"
 }
