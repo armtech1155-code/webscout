@@ -1,6 +1,28 @@
 {
  "sites": [
   {
+   "name": "OoOpsie",
+   "url": "https://ooopsie.dev",
+   "domain": "ooopsie.dev",
+   "category": "Design & 3D",
+   "source": "Hacker News (Show HN)",
+   "signal": "246 points, 104 comments",
+   "found_date": "2027-01-02",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
+   "name": "Bigwide",
+   "url": "https://bigwide.net",
+   "domain": "bigwide.net",
+   "category": "Social & Chat",
+   "source": "Hacker News search",
+   "signal": "141 points, 44 comments",
+   "found_date": "2027-01-02",
+   "ios_status": "No official iOS app found - needs verification",
+   "android_status": "No Play Store link found on website - needs verification"
+  },
+  {
    "name": "ArchLang",
    "url": "https://archlang.uk",
    "domain": "archlang.uk",
@@ -2349,13 +2371,14 @@
   "2026-12-29": 1,
   "2026-12-30": 4,
   "2026-12-31": 7,
-  "2027-01-01": 1
+  "2027-01-01": 1,
+  "2027-01-02": 2
  },
  "sources": [
-  "src_hn_keywords: 679 items",
+  "src_hn_keywords: 657 items",
   "src_hn_show: 387 items",
-  "src_lobsters: 92 items",
-  "candidates after filtering: 240"
+  "src_lobsters: 90 items",
+  "candidates after filtering: 237"
  ],
- "updated": "2027-01-01T12:25:21.487860Z"
+ "updated": "2027-01-02T11:15:49.963754Z"
 }
